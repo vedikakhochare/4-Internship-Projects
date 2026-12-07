@@ -1,0 +1,18 @@
+{
+  "name": "campus-faq-agent",
+  "private": true,
+  "type": "module",
+  "description": "Campus FAQ agent. Answers only from department documents and says I don't know otherwise.",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.7.7",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
