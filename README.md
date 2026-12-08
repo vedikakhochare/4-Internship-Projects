@@ -5,7 +5,7 @@ This repository contains four independent internship projects focused on AI-powe
 ## Projects
 
 ### 1. Campus FAQ Agent
-## Demo video: https://drive.google.com/file/d/150wP-FFp5bOcJI0s927OiIe-vvGEAinI/view?usp=sharing
+### Demo video: https://drive.google.com/file/d/150wP-FFp5bOcJI0s927OiIe-vvGEAinI/view?usp=sharing
 **Location:** `campus faq agent - Copy/campus-faq-agent`
 
 An AI-powered campus information assistant that answers questions using a limited collection of departmental documents.
